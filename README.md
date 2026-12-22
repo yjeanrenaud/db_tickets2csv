@@ -7,6 +7,11 @@ The csv files contain the date, start and destination as well as the price.
 - pdfplumber
 - pandas
 - real PDF files, no photos or scans
+```
+python -m venv .venv
+.venv/bin/python3 pip install pdfplumber pandas
+.venv/bin/python3 db_tickets_to_csv.py ...
+```
 ## usage: 
 ```
 db_tickets_to_csv.py [-h] [-o OUT] [--sep SEP] [--recursive]
